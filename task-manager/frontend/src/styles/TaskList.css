@@ -1,0 +1,100 @@
+.carousel-wrapper {
+  display: flex;
+  gap: 24px;
+  align-items: center;
+  margin: 30px 0;
+}
+
+.carousel-viewport {
+  display: flex;
+  overflow-x: auto;
+  overflow-y: hidden;
+  scroll-behavior: smooth;
+  flex: 1;
+  padding: 24px 0;
+  scrollbar-width: none;
+}
+
+.carousel-viewport::-webkit-scrollbar {
+  display: none;
+}
+
+.carousel-track {
+  display: flex;
+  gap: 32px;
+  padding: 0 24px;
+}
+
+.carousel-card {
+  min-width: 400px;
+  max-width: 400px;
+  background: #fff;
+  border-radius: 18px;
+  box-shadow: 0 4px 24px 0 rgba(0, 0, 0, 0.07);
+  padding: 24px;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  flex-shrink: 0;
+}
+
+.carousel-card:hover {
+  box-shadow: 0 8px 32px 0 rgba(0, 0, 0, 0.12);
+  transition: box-shadow 0.3s ease;
+}
+
+.carousel-nav {
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  color: white;
+  border: none;
+  border-radius: 50%;
+  width: 50px;
+  height: 50px;
+  font-size: 28px;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: all 0.3s ease;
+  box-shadow: 0 4px 15px rgba(102, 126, 234, 0.4);
+  flex-shrink: 0;
+}
+
+.carousel-nav:hover {
+  transform: scale(1.1);
+  box-shadow: 0 6px 20px rgba(102, 126, 234, 0.6);
+}
+
+.carousel-nav:active {
+  transform: scale(0.95);
+}
+
+.empty-carousel {
+  text-align: center;
+  padding: 40px;
+  color: #999;
+  font-size: 1.1em;
+}
+
+@media (max-width: 768px) {
+  .carousel-wrapper {
+    gap: 16px;
+  }
+
+  .carousel-card {
+    min-width: 320px;
+    max-width: 320px;
+    padding: 16px;
+  }
+
+  .carousel-nav {
+    width: 40px;
+    height: 40px;
+    font-size: 24px;
+  }
+
+  .carousel-track {
+    gap: 16px;
+    padding: 0 16px;
+  }
+}
